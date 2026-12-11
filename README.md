@@ -9,3 +9,5 @@ It can recieve numbers and returns the result. Each operation lives in a seperat
 ```
 npm test
 ```
+
+![logo](assets/logo.png)
